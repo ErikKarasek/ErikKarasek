@@ -1,16 +1,16 @@
 {
  "username": "ErikKarasek",
- "generated_at": "2026-12-25T12:26:34Z",
+ "generated_at": "2026-12-26T11:48:44Z",
  "range": {
   "start": "2025-12-21",
-  "end": "2026-12-25"
+  "end": "2026-12-26"
  },
  "total": 2324,
  "active_days": 119,
  "current_streak": {
-  "length": 12,
-  "start": "2026-12-13",
-  "end": "2026-12-24"
+  "length": 0,
+  "start": null,
+  "end": null
  },
  "longest_streak": {
   "length": 45,
@@ -1500,6 +1500,10 @@
   },
   {
    "date": "2026-12-25",
+   "count": 0
+  },
+  {
+   "date": "2026-12-26",
    "count": 0
   }
  ]

@@ -21,22 +21,22 @@ USER = "erik@github"
 # (key, value); a None key starts a new section with the value as its heading.
 INFO = [
     ("Name", "Erik Karásek"),
-    ("Role", "Full-stack developer"),
-    ("Day job", "Analyst / Tester @ Unicorn"),
+    ("Role", "AI automation, apps"),
+    ("Status", "Open to work"),
     ("Country", "Czech Republic"),
     ("Web", "erikkarasek.cz"),
     (None, "stack"),
     ("Languages", "TypeScript, Python, Rust"),
     ("Frontend", "React, Vite, GSAP"),
     ("Mobile", "React Native, Expo"),
-    ("Desktop", "Tauri"),
+    ("Desktop", "Tauri, SwiftUI"),
     ("Backend", "Supabase, PostgreSQL"),
     ("AI", "agents, tool calling"),
     ("Cloud", "Cloudflare Workers"),
     (None, "building"),
-    ("Nexus Grind", "desktop + mobile app"),
+    ("Wisp", "AI agent control panel"),
     ("Job Tracker", "AI job-hunt board"),
-    ("Portfolio", "Spider-Man themed"),
+    ("Nexus Grind", "desktop + mobile app"),
 ]
 
 FS = 14

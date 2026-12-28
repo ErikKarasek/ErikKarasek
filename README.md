@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td valign="top"><img src="./assets/portrait.svg" width="431" alt="Erik Karásek, ASCII portrait" /></td>
-<td valign="top"><img src="./assets/card.svg" width="429" alt="Erik Karásek: full-stack developer. TypeScript, React, React Native, Tauri, Supabase, AI agents." /></td>
+<td valign="top"><img src="./assets/card.svg" width="429" alt="Erik Karásek: AI automation and app developer, open to work. TypeScript, Python, Rust, React, Tauri, SwiftUI, Cloudflare Workers, AI agents." /></td>
 </tr>
 </table>
 
@@ -44,8 +44,8 @@
 <tr>
 <td width="50%" valign="top">
 
-**[Nexus Grind](https://github.com/ErikKarasek/nexus-grind-releases)**<br>
-Desktop (Tauri) and mobile (Expo) app, synced through Supabase.
+**[Wisp](https://github.com/ErikKarasek/wisp)**<br>
+Control panel over my AI agents: a Mac app in the notch, a SwiftUI iPhone app and a Cloudflare relay.
 
 </td>
 <td width="50%" valign="top">
@@ -58,14 +58,28 @@ Job-hunt board with an AI agent, a morning scout and a résumé fitted to each p
 <tr>
 <td width="50%" valign="top">
 
-**[Spidey Portfolio](https://github.com/ErikKarasek/spidey-portfolio)**<br>
-Spider-Man themed portfolio with GSAP animations, live at [erikkarasek.cz](https://erikkarasek.cz).
+**[Nexus Grind](https://github.com/ErikKarasek/nexus-grind-releases)**<br>
+Desktop (Tauri) and mobile (Expo) app, synced through Supabase.
 
 </td>
 <td width="50%" valign="top">
 
 **[Subscription Tracker](https://github.com/ErikKarasek/subscription-tracker)**<br>
 Tracks recurring subscriptions, real monthly spend and upcoming renewals.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Spidey Portfolio](https://github.com/ErikKarasek/spidey-portfolio)**<br>
+Spider-Man themed portfolio with GSAP animations, live at [erikkarasek.cz](https://erikkarasek.cz).
+
+</td>
+<td width="50%" valign="top">
+
+**[GitHub Reels](https://github.com/ErikKarasek/github-reels)**<br>
+Ranks GitHub Trending and AI news, then has Claude write short-video scripts in Czech.
 
 </td>
 </tr>
